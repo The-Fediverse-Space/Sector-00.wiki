@@ -1,1 +1,1 @@
-Welcome to the Sector-00 wiki!
+# Welcome to the Sector 00 wiki!
